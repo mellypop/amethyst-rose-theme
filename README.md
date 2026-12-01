@@ -12,6 +12,9 @@ to recognize the. The included install script (`install.sh`) will do this for yo
 but if you don't want to read the script or don't trust it, manually putting the
 files in the themes directory will work just the same.
 
+To use one or both of the themes, run `kitten themes`. These themes will be under
+the "User #" tab.
+
 ### Daylight
 
 ![A screenshot of a kitty terminal with a white background that uses pink and purple colors primarily.](assets/images/kitty-light.png)
@@ -25,6 +28,17 @@ files in the themes directory will work just the same.
 The lua scripts for this theme need to be added to the `~/.config/nvim/colors/`
 directory. The install script will do this for you, but feel free to handle this
 yourself.
+
+To use one of these themes, add one of the following to your `~/.confib/nvim/init.lua`:
+
+- Daylight
+    ```lua
+    vim.cmd.colorscheme("amethyst-rose-daylight");
+    ```
+- Midnight
+    ```lua
+    vim.cmd.colorscheme("amethyst-rose-midnight");
+    ```
 
 ### Daylight
 
