@@ -19,3 +19,17 @@ files in the themes directory will work just the same.
 ### Midnight
 
 ![A screenshot of a kitty terminal with a dark background that uses pink and purple colors primarily.](assets/images/kitty-dark.png)
+
+## neovim
+
+The lua scripts for this theme need to be added to the `~/.config/nvim/colors/`
+directory. The install script will do this for you, but feel free to handle this
+yourself.
+
+### Daylight
+
+![A screenshot of a neovim buffer with a white background that uses pink and purple colors primarily.](assets/images/nvim-light.png)
+
+### Midnight
+
+![A screenshot of a neovim buffer with a dark background that uses pink and purple colors primarily.](assets/images/nvim-dark.png)
