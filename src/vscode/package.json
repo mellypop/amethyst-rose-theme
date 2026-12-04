@@ -1,0 +1,30 @@
+{
+    "name": "amethyst-rose-theme",
+    "displayName": "Amethyst Rose",
+    "version": "1.0.0",
+    "description": "A pair of purple-and-rose color themes for VS Code: Amethyst Rose Daylight (light) and Amethyst Rose Midnight (dark).",
+    "publisher": "mellypop",
+    "engines": {
+        "vscode": "^1.105.0"
+    },
+    "categories": ["Themes"],
+    "license": "GPL-3.0-only",
+    "contributes": {
+        "themes": [
+            {
+                "label": "Amethyst Rose Daylight",
+                "uiTheme": "vs",
+                "path": "./themes/daylight.json"
+            },
+            {
+                "label": "Amethyst Rose Midnight",
+                "uiTheme": "vs-dark",
+                "path": "./themes/midnight.json"
+            }
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/mellypop/amethyst-rose-theme.git"
+    }
+}
